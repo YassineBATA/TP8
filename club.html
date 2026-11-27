@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Le club informatique</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/club.js" defer></script>
+</head>
+<body>
+  <h1 id="titre">Le club informatique</h1>
+  <img src="img/logo.png" alt="Logo du club">
+  <p class="info">Réunion le 15 décembre à 14 h 30</p>
+  <p id="salle" class="info">Salle <b>B12</b></p>
+  <a href="https://github.com">GitHub</a>
+  <a href="https://docs.python.org">python</a>
+  <button id="btnBonjour">Bonjour</button>
+  <button class="atelier">HTML</button>
+  <button class="atelier">CSS</button>
+  <button class="atelier">JavaScript</button>
+  <button class="atelier">Git</button>
+  <p id="choix">Aucun atelier choisi</p>
+  <p id="message"></p>
+  <form id="inscription">
+    <p>
+      <label for="prenom">Prénom :</label>
+      <input type="text" id="prenom" name="prenom">
+    </p>
+    <p>
+      <label for="niveau">Niveau :</label>
+      <select id="niveau" name="niveau">
+        <option value="">Choisir</option>
+        <option value="L1">1ère année</option>
+        <option value="L2">2ème année</option>
+      </select>
+    </p>
+    <p>
+      <input type="checkbox" id="charte" name="charte">
+      <label for="charte">J'accepte la charte</label>
+    </p>
+    <button type="submit">S'inscrire</button>
+    <button type="reset">Initialiser</button>
+  </form>
+</body>
+</html>

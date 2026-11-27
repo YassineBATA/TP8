@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz interactif</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <h1>Quiz JavaScript</h1>
+  <form id="quiz">
+    <p>
+      <label for="joueur">Prénom du joueur :</label>
+      <input type="text" id="joueur" name="joueur">
+    </p>
+
+    <div id="bloc-q1" class="question">
+      <p>1. Quelle méthode sélectionne un élément par son sélecteur CSS ?</p>
+      <label><input type="radio" name="q1" value="a"> getElementById</label>
+      <label><input type="radio" name="q1" value="b"> querySelector</label>
+      <label><input type="radio" name="q1" value="c"> getElementsByTagName</label>
+    </div>
+
+    <div id="bloc-q2" class="question">
+      <p>2. Quel événement se déclenche à la soumission d'un formulaire ?</p>
+      <label><input type="radio" name="q2" value="a"> change</label>
+      <label><input type="radio" name="q2" value="b"> input</label>
+      <label><input type="radio" name="q2" value="c"> submit</label>
+    </div>
+
+    <div id="bloc-q3" class="question">
+      <p>3. Compléter la méthode : e._____Default()</p>
+      <select name="q3">
+        <option value="">-- Choisir --</option>
+        <option value="stop">stop</option>
+        <option value="prevent">prevent</option>
+        <option value="cancel">cancel</option>
+      </select>
+    </div>
+
+    <div id="bloc-q4" class="question">
+      <p>4. Quelle propriété récupère la valeur saisie dans un champ texte ?</p>
+      <input type="text" name="q4">
+    </div>
+
+    <button type="submit">Valider</button>
+    <button type="reset">Recommencer</button>
+  </form>
+
+  <p id="score"></p>
+  <ol id="palmares"></ol>
+</body>
+</html>
